@@ -9,3 +9,5 @@ Welcome to the react-slingshot wiki!
 * Provide examples for other meta features: mock api, lazy loading
 * App Demo to epitomise the synergy of Forms, Components, Style
 * Implement auto-documenting components
+
+Note: list is also visible on Demo-App within the starter kit runner
